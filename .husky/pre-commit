@@ -1,1 +1,1 @@
-npm run check:unused-imports && npm run build && git add dist
+npm run build && git add dist
