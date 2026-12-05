@@ -1,5 +1,5 @@
 # Phase 5: Content Plan & Editorial Calendar
-Approved by Dave, June 10, 2026. Companion to the June 10 status note in docs/archive/planning/PROJECT_STATUS_2026-06-10.md.
+Approved by Dave, June 10, 2026. Companion to PROJECT_STATUS_2026-06-10.md.
 
 ## Why these posts (the data)
 GSC regex pull June 10 (Mar 9 - Jun 8, 2026), queries matching weight/loss/fat/cost/price/much/rate/fee/cheap/afford/busy/minute/session/month: **91 queries, 595 impressions, 0 clicks, avg position 44.9.** Real demand, no page targeting it.
