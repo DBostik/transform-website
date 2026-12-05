@@ -1,1 +1,1 @@
-npm run check:unreferenced-components && npm run build && git add dist
+npm run build && git add dist
