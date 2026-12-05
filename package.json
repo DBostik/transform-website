@@ -8,6 +8,7 @@
     "build": "astro build",
     "postbuild": "node scripts/generate-sitemap.js",
     "preview": "astro preview",
+    "check:unreferenced-components": "node scripts/check-unreferenced-components.mjs",
     "astro": "astro",
     "prepare": "husky"
   },
