@@ -5,7 +5,7 @@ import PricingCard from '../components/ui/PricingCard.astro';
 import Navigation from '../components/Navigation.astro';
 import PopupForm from '../components/PopupForm.astro';
 import Footer from '../components/Footer.astro';
-import StyledGHLQuickLead from '../components/integration/StyledGHLQuickLead.astro';
+import QuickLeadCard from '../components/integration/QuickLeadCard.astro';
 
 import BaseHead from '../components/BaseHead.astro';
 const pageTitle = "Private Personal Training Studio in Chicago | Transform";
@@ -321,30 +321,13 @@ const pageDescription = "Private 30-minute personal training at our Lakeview, Ch
     </div>
   </section>
 
-  <section id="consultation" style="position: relative; background-image: url('/images/form-background.webp'); background-size: cover; background-position: center; padding: 3rem 0;">
-    <div style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(14, 165, 233, 0.6), rgba(14, 165, 233, 0.55));"></div>
-    <div class="container" style="position: relative; z-index: 1;">
-      <div style="max-width: 600px; margin: 0 auto;">
-        <div style="text-align: center; margin-bottom: 2rem;">
-          <h2 style="font-family: var(--font-heading); font-size: 1.875rem; font-weight: 700; color: white; margin-bottom: 0.75rem;">
-            Request a Complimentary Consultation
-          </h2>
-          <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.125rem;">
-            Take the first step towards your fitness goals. We'll respond within 24 hours.
-          </p>
-        </div>
-        
-        <div style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: var(--shadow-xl);">
-          <!-- HighLevel Quick Lead Form (same working embed as the homepage) -->
-          <StyledGHLQuickLead />
-
-          <p style="text-align: center; font-size: 0.875rem; color: var(--color-black-500); margin-top: 1rem;">
-            We'll respond within 24 hours to schedule your free session.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
+  <QuickLeadCard
+    layout="intro"
+    showEmbedComment
+    scopeId="m3txazsd"
+    heading="Request a Complimentary Consultation"
+    description="Take the first step towards your fitness goals. We'll respond within 24 hours."
+  />
 
   </main>
   <Footer />
