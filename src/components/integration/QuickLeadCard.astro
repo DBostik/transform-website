@@ -1,0 +1,72 @@
+---
+import StyledGHLQuickLead from './StyledGHLQuickLead.astro';
+
+interface Props {
+  heading: string;
+  description: string;
+  sectionId?: string;
+  layout?: 'intro' | 'stacked';
+  showEmbedComment?: boolean;
+  scopeId?: string;
+}
+
+const {
+  heading,
+  description,
+  sectionId = 'consultation',
+  layout = 'stacked',
+  showEmbedComment = false,
+  scopeId,
+} = Astro.props;
+
+// Astro stamps data-astro-cid only on elements in the same file as a <style>
+// block. This card is a child, so the page's id has to be reapplied or the
+// built markup drops the attribute.
+const scope: Record<string, true> = scopeId ? { [`data-astro-cid-${scopeId}`]: true } : {};
+
+// Newlines are part of the text nodes in the current build. Template
+// whitespace around the stacked heading is omitted so the compressor
+// does not turn it into a second space.
+const headingHtml = `\n${heading}\n`;
+const descriptionHtml = `\n${description}\n`;
+const noteHtml = "\nWe'll respond within 24 hours to schedule your free session.\n";
+const embedComment = ' <!-- HighLevel Quick Lead Form (same working embed as the homepage) --> ';
+
+const sectionStyle =
+  "position: relative; background-image: url('/images/form-background.webp'); background-size: cover; background-position: center; padding: 3rem 0;";
+const headingStyle =
+  'font-family: var(--font-heading); font-size: 1.875rem; font-weight: 700; color: white; margin-bottom: 0.75rem;';
+const noteStyle =
+  'text-align: center; font-size: 0.875rem; color: var(--color-black-500); margin-top: 1rem;';
+
+const isIntro = layout === 'intro';
+const overlayStyle = isIntro
+  ? 'position: absolute; inset: 0; background: linear-gradient(135deg, rgba(14, 165, 233, 0.6), rgba(14, 165, 233, 0.55));'
+  : 'position: absolute; inset: 0; background: rgba(15, 23, 42, 0.85);';
+const frameStyle = isIntro
+  ? 'max-width: 600px; margin: 0 auto;'
+  : 'max-width: 640px; margin: 0 auto; text-align: center;';
+const descriptionStyle = isIntro
+  ? 'color: rgba(255, 255, 255, 0.9); font-size: 1.125rem;'
+  : 'color: rgba(255,255,255,0.9); margin-bottom: 2rem;';
+const cardStyle = isIntro
+  ? 'background: white; padding: 2rem; border-radius: 1rem; box-shadow: var(--shadow-xl);'
+  : 'background: white; padding: 2rem; border-radius: 1rem; box-shadow: var(--shadow-xl); text-align: left;';
+---
+
+<section id={sectionId} style={sectionStyle} {...scope}>
+  <div style={overlayStyle} {...scope}></div>
+  <div class="container" style="position: relative; z-index: 1;" {...scope}>
+    <div style={frameStyle} {...scope}>
+      {isIntro ? (
+        <div style="text-align: center; margin-bottom: 2rem;" {...scope}>
+          <h2 style={headingStyle} {...scope} set:html={headingHtml} />
+          <p style={descriptionStyle} {...scope} set:html={descriptionHtml} />
+        </div>
+      ) : <><h2 style={headingStyle} {...scope} set:html={headingHtml} /> <p style={descriptionStyle} {...scope} set:html={descriptionHtml} /></>}
+      <div style={cardStyle} {...scope}>{showEmbedComment ? <Fragment set:html={embedComment} /> : <Fragment set:html=" " />}<StyledGHLQuickLead />
+        <p style={noteStyle} {...scope} set:html={noteHtml} />
+      </div>
+    </div>
+  </div>
+</section>

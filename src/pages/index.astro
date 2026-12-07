@@ -5,7 +5,7 @@ import ServiceCard from '../components/ui/ServiceCard.astro';
 import TestimonialCard from '../components/ui/TestimonialCard.astro';
 import Navigation from '../components/Navigation.astro';
 import Footer from '../components/Footer.astro';
-import StyledGHLQuickLead from '../components/integration/StyledGHLQuickLead.astro';
+import QuickLeadCard from '../components/integration/QuickLeadCard.astro';
 
 import BaseHead from '../components/BaseHead.astro';
 const pageTitle = "Personal Trainer Chicago | Transform Personal Training";
@@ -494,29 +494,12 @@ const pageDescription = "Private 1-on-1 personal training in our Lakeview, Chica
     </div>
   </section>
 
-  <section id="consultation-form" style="position: relative; background-image: url('/images/form-background.webp'); background-size: cover; background-position: center; padding: 3rem 0;">
-    <div style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(14, 165, 233, 0.6), rgba(14, 165, 233, 0.55));"></div>
-    <div class="container" style="position: relative; z-index: 1;">
-      <div style="max-width: 600px; margin: 0 auto;">
-        <div style="text-align: center; margin-bottom: 2rem;">
-          <h2 style="font-family: var(--font-heading); font-size: 1.875rem; font-weight: 700; color: white; margin-bottom: 0.75rem;">
-            Ready to Transform Your Life?
-          </h2>
-          <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.125rem;">
-            Schedule your FREE consultation today and take the first step towards your fitness goals.
-          </p>
-        </div>
-        
-        <div style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: var(--shadow-xl);">
-          <StyledGHLQuickLead />
-          
-          <p style="text-align: center; font-size: 0.875rem; color: var(--color-black-500); margin-top: 1rem;">
-            We'll respond within 24 hours to schedule your free session.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
+  <QuickLeadCard
+    sectionId="consultation-form"
+    layout="intro"
+    heading="Ready to Transform Your Life?"
+    description="Schedule your FREE consultation today and take the first step towards your fitness goals."
+  />
 
   </main>
   <Footer />
