@@ -47,7 +47,7 @@ Statuses: not started / drafted / approved / published. Image: needed / done.
 | 16 | 16-how-much-does-online-personal-training-cost.md | How Much Does Online Personal Training Cost? (2026 Guide) | published | done | October 14, 2026 |
 | 17 | 17-what-happens-in-your-free-first-personal-training-session.md | What Happens in Your Free First Personal Training Session (Chicago) | published | done | October 28, 2026 |
 | 18 | 18-in-home-personal-trainer-vs-private-studio-chicago.md | In-Home Personal Trainer vs Private Studio in Chicago: Which Fits You? | published | done | November 25, 2026 |
-| 19 | 19-training-with-a-partner-in-chicago-1on1-vs-semi-private.md | Training With a Partner in Chicago: 1-on-1 vs Semi-Private Sessions | approved | done | |
+| 19 | 19-training-with-a-partner-in-chicago-1on1-vs-semi-private.md | Training With a Partner in Chicago: 1-on-1 vs Semi-Private Sessions | published | done | December 9, 2026 |
 
 ## Staging dates
 
